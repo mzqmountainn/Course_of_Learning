@@ -64,5 +64,6 @@ add_executable(self #双指针实现字符串反向.cpp
         #graph/Dijkstra.cpp
         #graph/floyd.cpp
         graph/UnionFind.cpp
+        graph/Astar.cpp
         #tree/huffman.cpp
 )
